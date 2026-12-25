@@ -1,0 +1,12 @@
+{
+  "domain": "ez_doorberll_local",
+  "name": "Ez Doorberll local",
+  "codeowners": ["@manducagiuseppe"],
+  "config_flow": true,
+  "dependencies": ["ezviz"],
+  "documentation": "https://github.com/manducagiuseppe/ez-doorberll-local",
+  "integration_type": "hub",
+  "iot_class": "cloud_polling",
+  "issue_tracker": "https://github.com/manducagiuseppe/ez-doorberll-local/issues",
+  "version": "0.1.0"
+}

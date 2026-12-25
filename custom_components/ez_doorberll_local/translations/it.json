@@ -1,0 +1,33 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Importa i dispositivi EZVIZ",
+        "description": "Questa anteprima usa il cloud EZVIZ una sola volta per importare HP7 e BC1C. Salva solo regione e inventario. Video, eventi e comandi non sono ancora disponibili.",
+        "data": {"region": "Regione (eu, us, asia)", "email": "Email EZVIZ", "password": "Password EZVIZ"}
+      },
+      "verify": {
+        "title": "Verifica dell’account",
+        "description": "Inserisci il codice ricevuto da EZVIZ entro tre minuti.",
+        "data": {"code": "Codice di verifica"}
+      },
+      "devices": {
+        "title": "Scegli i dispositivi",
+        "description": "I dispositivi selezionati verranno aggiunti al registro di Home Assistant senza entità di controllo.",
+        "data": {"devices": "Dispositivi da importare"}
+      }
+    },
+    "error": {
+      "cannot_connect": "Connessione a EZVIZ non riuscita. Riprova più tardi.",
+      "invalid_auth": "Controlla le credenziali e il codice di verifica.",
+      "login_failed": "EZVIZ non ha completato l’accesso o la lettura dei dispositivi. Controlla regione e credenziali.",
+      "unexpected": "Risposta inattesa di EZVIZ. Riprova più tardi.",
+      "select_device": "Seleziona almeno un dispositivo dell’elenco."
+    },
+    "abort": {
+      "already_configured": "Account già importato per questa regione.",
+      "expired": "Verifica scaduta. Ripeti l’accesso.",
+      "no_devices": "Nessun HP7 o BC1C riconosciuto su questo account."
+    }
+  }
+}
